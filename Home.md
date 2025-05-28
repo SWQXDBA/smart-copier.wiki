@@ -1,1 +1,1 @@
-[See](https://deepwiki.com/SWQXDBA/smart-copier)
+See [deepwiki](https://deepwiki.com/SWQXDBA/smart-copier)
